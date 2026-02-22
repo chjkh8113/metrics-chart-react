@@ -1,0 +1,35 @@
+{
+  "name": "metrics-chart-react",
+  "version": "1.0.0",
+  "description": "A beautiful, reusable time-series chart component for React with interactive hover, multiple lines, and customizable theming.",
+  "main": "src/MetricsChart.tsx",
+  "types": "src/MetricsChart.tsx",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chjkh8113/metrics-chart-react.git"
+  },
+  "keywords": [
+    "react",
+    "chart",
+    "metrics",
+    "time-series",
+    "graph",
+    "visualization",
+    "tailwind",
+    "typescript"
+  ],
+  "author": "Ahmad Reza Sarkhail",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "lucide-react": ">=0.300.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
